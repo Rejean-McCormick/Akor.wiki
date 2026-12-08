@@ -1,5 +1,11 @@
 # Integration Contracts
 
+## Receiving-boundary distinction
+
+P1 owner checks validate shape and source fidelity; P2 emits only task/role references with raw source/preview hashes; P3 accepts strict P2 JSON and emits an untrusted digest-bound request. P1 shape references allow mixed case and underscore, whereas P3 accepts lowercase alphanumeric/hyphen references. Do not infer P3 admission from P1 display validity. See [Tandem Review and Authority](Tandem-Review-and-Authority) for the exact formats and V11 evidence.
+
+> **December 7, 2026 update:** Akor 0.1.0 remains a read-only design/review tool; Tandem P2.2 repairs Windows chain checks and P3 creates an untrusted request, not runtime admission. See [Tandem Review and Authority](Tandem-Review-and-Authority). Dated evidence below retains its original scope.
+
 **Status: contract-design guide, not a published Akor HTTP API.** Names and JSON sketches below are **proposals**. Implementations must first check actual versions, routes, ownership and permission models in all neighboring repositories.
 
 ## Inputs that exist in the supplied sources

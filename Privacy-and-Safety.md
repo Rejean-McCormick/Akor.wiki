@@ -1,5 +1,18 @@
 # Privacy, Safety, and Authorization
 
+## P3 request: concrete rejection and output rules
+
+`from_intent_bytes` parses strict UTF-8 JSON, rejects duplicate keys and non-finite values, requires exactly the expected P2 fields, the synthetic mode and Orgo authority label. Tenant/World/release must be valid UUIDs; source and preview hashes must be 64 lowercase hexadecimal characters. It accepts 1–50 distinct task references with only `task_ref` and `role_code`. All incoming authority flags must be false.
+
+The result binds the raw input bytes, reports the task count and sets `runtime_admitted`, `teacher_authorized`, `permissions_verified`, `world_release_verified`, `dispatch_allowed` and `may_publish_to_child` to false. It does not return the task payload or identify a child. Structural checks do not prove authorization or source authenticity. See [Tandem Review and Authority](Tandem-Review-and-Authority).
+
+### Snapshot code landmarks (static review)
+
+- `src/akor/tandem_authority_request.py` — `AdmissionRequestDenied`, `from_intent_bytes`, `from_intent_path`
+- `tests/test_tandem_authority_request.py` — `AuthorityRequestTests`
+
+Owner documentation: `docs/TANDEM_EDUCATION_P3_AUTHORITY_REQUEST.md`. Test files are present in the snapshot; their execution was not repeated for this wiki review.
+
 Akor's target audience includes children. Collaboration introduces risks: seeing another learner's details, disclosing role secrets, unmoderated contact, peer pressure, identity confusion, and publication of work without review. **Privacy and access control must be designed before a classroom deployment.**
 
 ## Non-negotiable boundaries

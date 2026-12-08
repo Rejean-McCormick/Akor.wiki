@@ -1,5 +1,12 @@
 # Mission Lifecycle
 
+## Tandem P3: design intent, not a runtime transition
+
+`akor.tandem-authority-request/1.0` is a request with status `AWAITING_SERVER_VERIFICATION`. Akor validates the P2 whitelist, UUIDs, digests, nonduplicate tasks and false authority flags. Its hash binds the raw P2 intent bytes, not a signature. It cannot mint an Orgo identity, teacher token or WorldRelease. The receiving authority must independently verify identity, current World and teacher approval before an idempotent decision. No HTTP or database transaction is introduced by P3. See [Tandem Review and Authority](Tandem-Review-and-Authority).
+
+**Snapshot references:** `docs/TANDEM_EDUCATION_P3_AUTHORITY_REQUEST.md`, `src/akor/tandem_authority_request.py`.
+
+
 This is the **proposed Akor integration lifecycle**. Orgo owns actual operational transitions. Akor adapts approved intent and presents authorized views.
 
 ## Phases

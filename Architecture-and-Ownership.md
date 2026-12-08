@@ -1,5 +1,28 @@
 # Architecture and Ownership
 
+## Local bridge and the authority request
+
+The P2 review and P3 request are **different artifacts**, not successive authorizations. The local gate validates the reviewed synthetic preview; P2 produces an intent for review. P3 accepts that intent only after closed-field, UUID, digest, duplicate-task and false-authority checks. It binds the raw P2 bytes by SHA-256 and emits `akor.tandem-authority-request/1.0` with `AWAITING_SERVER_VERIFICATION`. This hash is not a signature.
+
+| Stage | Meaning | Forbidden inference |
+|---|---|---|
+| Kontexte / Kompose preview | Proposed role and dependencies | Real membership or assignment |
+| Akor P2 | Review intent | Approved mission launch |
+| Akor P3 | Untrusted request for server verification | Teacher identity, session or WorldRelease |
+| Orgo server (separate target step) | Verify identity, live release and teacher approval; commit idempotently | Authority derived from a local JSON file |
+
+An unavailable Orgo service must not turn the preview into a local runtime. See [Tandem Review and Authority](Tandem-Review-and-Authority) and [Mission Lifecycle](Mission-Lifecycle).
+
+### Snapshot code landmarks (static review)
+
+- `src/akor/preflight.py` — `locate`, `read`, `sha`, `save`
+- `src/akor/tandem_gate.py` — `GateError`, `verify_handoff`, `main`
+- `src/akor/tandem_intent.py` — `prepare_intent`, `main`
+- `src/akor/tandem_authority_request.py` — `AdmissionRequestDenied`, `from_intent_bytes`, `from_intent_path`
+- `tests/test_tandem_authority_request.py` — `AuthorityRequestTests`
+
+Owner documentation: `docs/wiki/Architecture-and-Ownership.md`, `docs/TANDEM_EDUCATION_P3_AUTHORITY_REQUEST.md`. Test files are present in the snapshot; their execution was not repeated for this wiki review.
+
 ## Canonical separation
 
 Akor must connect the existing products **without taking ownership of their business state**.

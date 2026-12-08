@@ -30,3 +30,19 @@ Ekole v4 provides a protected teacher workspace and B1–B8 review assets. The `
 Akor should integrate with the newer Ekole teacher surface without overwriting its unrelated image editor, Kristal/Spek publication workflow, or local content policies.
 
 See [Learning Evidence](Learning-Evidence), [Mission Lifecycle](Mission-Lifecycle) and [Project Status](Project-Status).
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+P3 authority request, not approval or dispatch.
+
+### Tandem Éducation P3 — Akor (demande non fiable)
+
+- `akor.tandem-authority-request/1.0` est une **demande**, jamais une autorisation.
+- Le producteur `src/akor/tandem_authority_request.py` valide les champs P2 en liste blanche, les UUID, les empreintes, la non-duplication des tâches et le fait que TOUS les indicateurs d'autorité sont `false`.
+- La demande contient le SHA-256 des octets bruts de l'intention P2 (pas une signature). Elle ne transporte ni personne, ni rôle scolaire reconnu, ni indice caché.
+- Akor n'a pas le droit de créer un actor Orgo, une session, un token d'enseignant ou une WorldRelease.
+- Une demande P3 valide ne constitue pas un droit de lancer une mission : son statut est `AWAITING_SERVER_VERIFICATION`.
+- Le service destinataire doit vérifier l'identité Orgo lui-même, consulter les données courantes du World et de l'approbation enseignante, et produire la décision dans une transaction idempotente (pas implémenté en P3).
+- Aucun HTTP, aucune base, aucun VPS ni aucun enfant n'est impliqué dans cet ajout.
+
+Source du dépôt : `docs/TANDEM_EDUCATION_P3_AUTHORITY_REQUEST.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

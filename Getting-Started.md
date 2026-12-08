@@ -1,5 +1,7 @@
 # Getting Started
 
+> **December 7, 2026 update:** Akor 0.1.0 remains a read-only design/review tool; Tandem P2.2 repairs Windows chain checks and P3 creates an untrusted request, not runtime admission. See [Tandem Review and Authority](Tandem-Review-and-Authority). Dated evidence below retains its original scope.
+
 ## If you just want to read the wiki
 
 Start with [Home](Home), then [Vision and Name](Vision-and-Name), [Collaborative Learning Principles](Collaborative-Learning-Principles) and [Village Bakery Walkthrough](Village-Bakery-Walkthrough).
