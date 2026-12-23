@@ -1,5 +1,9 @@
 # Teacher Experience
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** It flags missing mandatory role tasks, roles without a preparation step, a selected course not directly referenced by a step, and the need to review private fragments. It does not infer ability, scores, permissions or assignments. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 Akor supports the teacher as **designer, facilitator, moderator and pedagogical reviewer**, not as a passive viewer of automated scores.
 
 ## Before a mission

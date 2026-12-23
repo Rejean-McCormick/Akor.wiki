@@ -1,5 +1,9 @@
 # Project Status
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The function review_education_plan accepts koa.education-plan/1 and returns akor.education-review/1, with review_only=true and runtime_authority=false. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 > **December 7, 2026 update:** Akor 0.1.0 remains a read-only design/review tool; Tandem P2.2 repairs Windows chain checks and P3 creates an untrusted request, not runtime admission. See [Tandem Review and Authority](Tandem-Review-and-Authority). Dated evidence below retains its original scope.
 
 ## October 27, 2026 — source-verified update

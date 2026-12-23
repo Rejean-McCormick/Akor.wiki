@@ -1,5 +1,11 @@
 # Akor — Learning in Concert
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** The December source includes a teacher-only review of compiled educational plans; runtime admission remains outside Akor.
+>
+> **Version/scope: ** 0.1.0 (local review tool). See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
 > **December 7, 2026 snapshot update.** Akor 0.1.0 remains a read-only design/review tool; Tandem P2.2 repairs Windows chain checks and P3 creates an untrusted request, not runtime admission.
 
 - [Tandem Review and Authority](Tandem-Review-and-Authority)

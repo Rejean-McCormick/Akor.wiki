@@ -1,5 +1,9 @@
 # Integration Contracts
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The local preflight remains an auditable, non-mutating bridge. Its teacher review HTML has a separate local Wormhole navigation link; that link is not an authorization or operational handoff. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Receiving-boundary distinction
 
 P1 owner checks validate shape and source fidelity; P2 emits only task/role references with raw source/preview hashes; P3 accepts strict P2 JSON and emits an untrusted digest-bound request. P1 shape references allow mixed case and underscore, whereas P3 accepts lowercase alphanumeric/hyphen references. Do not infer P3 admission from P1 display validity. See [Tandem Review and Authority](Tandem-Review-and-Authority) for the exact formats and V11 evidence.
